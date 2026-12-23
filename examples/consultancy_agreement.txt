@@ -1,0 +1,8 @@
+CONSULTANCY AGREEMENT (synthetic example)
+1. The Consultant will deliver a market research report on adult learning trends.
+2. This agreement may be ended by either party on 90 days' written notice.
+3. Payment is due 30 days after the invoice date.
+4. Total liability of each party is capped at £2,000,000.
+5. Each party shall keep the other party's Confidential Information secret and shall not disclose it to any third party.
+6. The Processor will only handle the Controller's personal information as instructed and in compliance with the GDPR.
+7. English law applies to this agreement and the English courts decide any dispute.
