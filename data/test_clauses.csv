@@ -1,0 +1,29 @@
+text,label,field
+"We may bring the contract to an end by sending you one month's notice by email.",termination,notice_days=30
+"If the Client wishes to cancel, it must tell the Provider in writing at least 60 days in advance.",termination,notice_days=60
+"Either side can walk away from this arrangement with two weeks' notice.",termination,notice_days=14
+"Following the first year, this licence rolls over annually unless cancelled.",auto_renewal,renew_months=12
+"The subscription continues on a rolling 12-month basis until one of us cancels it.",auto_renewal,renew_months=12
+"At the end of the term the order is extended for another 24 months without further action by the parties.",auto_renewal,renew_months=24
+"Nothing in this agreement limits either party's liability, which shall be unlimited.",liability_cap,cap=unlimited
+"The Provider's responsibility for damages will never be more than £50,000 in total.",liability_cap,cap=50000
+"Our liability to you is restricted to the amount you paid us in the previous twelve months.",liability_cap,cap=fees
+"English law applies to this agreement and the English courts decide any dispute.",governing_law,law=England
+"This document is to be interpreted under the law of the State of California.",governing_law,law=California
+"Disputes will be resolved under Irish law in the courts of Dublin.",governing_law,law=Ireland
+"The Processor will only handle the Controller's personal information as instructed and in compliance with the GDPR.",data_protection,
+"Customer data containing personal information may be stored in data centres in the United States.",data_protection,
+"The vendor must tell us within 72 hours if any personal data it holds for us is lost or stolen.",data_protection,
+"Payment is due 30 days after the invoice date.",payment_terms,pay_days=30
+"The Client will settle all invoices within ninety days of receipt.",payment_terms,pay_days=90
+"Amounts owed must be paid in full within 45 days, otherwise interest is charged.",payment_terms,pay_days=45
+"Neither party will share the other's secret business information with anyone outside the project team.",confidentiality,
+"All non-public information received under this agreement must be kept private for five years after it ends.",confidentiality,
+"The receiving party must protect the disclosing party's proprietary information with at least reasonable care.",confidentiality,
+"This agreement may be signed in any number of counterparts.",other,
+"The Supplier will provide a named account manager for the duration of the project.",other,
+"If any provision is found invalid, the rest of the agreement remains in force.",other,
+"The Supplier will use reasonable endeavours to meet the delivery dates.",other,
+"No failure to exercise a right shall be a waiver of that right.",other,
+"This agreement may be ended by either party on 90 days' written notice.",termination,notice_days=90
+"Total liability of each party is capped at £2,000,000.",liability_cap,cap=2000000
