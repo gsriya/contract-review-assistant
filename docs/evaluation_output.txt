@@ -1,0 +1,25 @@
+Test clauses: 28 (hand-written, different wording from training)
+Keyword baseline: accuracy 0.43, macro F1 0.36
+TF-IDF + LogReg:  accuracy 0.89, macro F1 0.90
+                 precision    recall  f1-score   support
+
+   auto_renewal       1.00      1.00      1.00         3
+confidentiality       1.00      0.67      0.80         3
+data_protection       0.75      1.00      0.86         3
+  governing_law       1.00      0.67      0.80         3
+  liability_cap       1.00      1.00      1.00         4
+          other       0.67      0.80      0.73         5
+  payment_terms       1.00      1.00      1.00         3
+    termination       1.00      1.00      1.00         4
+
+       accuracy                           0.89        28
+      macro avg       0.93      0.89      0.90        28
+   weighted avg       0.91      0.89      0.89        28
+
+Misclassified:
+  true=governing_law   pred=other           This document is to be interpreted under the law of the State of Calif
+  true=confidentiality pred=other           The receiving party must protect the disclosing party's proprietary in
+  true=other           pred=data_protection The Supplier will provide a named account manager for the duration of 
+
+Field extraction (using the true clause label):
+Field extraction accuracy: 17/17
