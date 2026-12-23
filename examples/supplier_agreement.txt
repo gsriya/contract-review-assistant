@@ -1,0 +1,9 @@
+SOFTWARE SUBSCRIPTION AGREEMENT (synthetic example)
+1. The Supplier grants the Customer access to the learning analytics platform for an initial term of 12 months.
+2. Following the first year, this licence rolls over annually unless cancelled.
+3. Either party may terminate this Agreement by giving 14 days' written notice to the other party.
+4. The Customer shall pay each valid invoice within 90 days of the date of the invoice.
+5. Nothing in this agreement limits either party's liability, which shall be unlimited.
+6. Customer data containing personal information may be stored in data centres in the United States.
+7. This Agreement shall be governed by and construed in accordance with the laws of New York.
+8. This Agreement constitutes the entire agreement between the parties.
